@@ -100,6 +100,7 @@ function projectMatches(project) {
     project.categoryLabel,
     details.location,
     details.client,
+    details.collaboration,
     details.duration,
     Array.isArray(details.software) ? details.software.join(' ') : details.software,
     Array.isArray(details.scope) ? details.scope.join(' ') : details.scope
@@ -137,9 +138,11 @@ function renderCard(project, gridEl) {
 
   const labelHtml = thumb
     ? `<div class="card__label">
-         <span class="card__title">${escapeHtml(project.title)}</span>
+         <div class="card__label-row">
+           <span class="card__title">${escapeHtml(project.title)}</span>
+           <span class="card__cta">Gallery →</span>
+         </div>
          ${project.description ? `<span class="card__sub">${escapeHtml(project.description)}</span>` : ''}
-         <span class="card__cta">View gallery →</span>
        </div>`
     : `<div class="card__label card__label--no-image">
          ${project.description ? `<span class="card__sub card__sub--two-line">${escapeHtml(project.description)}</span>` : ''}
@@ -234,6 +237,7 @@ function openProject(project, updateHash = true) {
     ['#modal-detail-location', 'Location', details.location],
     ['#modal-detail-area', 'Area', details.area],
     ['#modal-detail-client', 'Client', details.client],
+    ['#modal-detail-collaboration', 'Collaboration', details.collaboration],
     ['#modal-detail-duration', 'Duration', details.duration],
     ['#modal-detail-phase', 'Phase', project.phase && !String(details.duration || '').toLowerCase().includes(project.phase.toLowerCase()) ? project.phase : ''],
     ['#modal-detail-software', 'Software', details.software],

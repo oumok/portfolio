@@ -449,9 +449,9 @@ section.skills.frosted-pane {
 /* Badges on cards & modal */
 .card__badges {
   position: absolute;
-  top: 0.7rem;
-  left: 0.7rem;
-  right: 0.7rem;
+  top: 0.55rem;
+  left: 0.55rem;
+  right: 0.55rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -504,46 +504,68 @@ section.skills.frosted-pane {
   left: 0;
   right: 0;
   bottom: 0;
-  padding: 1.8rem 1rem 0.85rem;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, .78) 55%, rgba(0, 0, 0, .92) 100%);
+  padding: 0.5rem 0.85rem 0.55rem;
+  background: rgba(12, 12, 15, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.12rem;
+  transition: background .2s ease;
+}
+.card:hover .card__label,
+.card:focus-visible .card__label {
+  background: rgba(12, 12, 15, 0.82);
+}
+.card__label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
 }
 .card--no-image .card__label {
-  padding-top: 1.1rem;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, .48) 100%);
+  padding: 0.6rem 0.9rem 0.65rem;
+  background: rgba(12, 12, 15, 0.5);
+  border-top: 1px solid rgba(199, 178, 153, 0.14);
 }
 .card__sub--two-line {
   -webkit-line-clamp: 2;
 }
 .card__title {
-  font-size: 1.02rem;
+  font-size: 0.95rem;
   font-weight: 600;
   color: #fff;
   line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .card__sub {
-  font-size: 0.8rem;
-  color: #cfcfd6;
+  font-size: 0.76rem;
+  color: #d2d2d9;
   display: -webkit-box;
   -webkit-line-clamp: 1;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 .card__cta {
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--accent);
   opacity: 0;
-  transform: translateY(4px);
-  transition: opacity .2s ease, transform .2s ease;
-  margin-top: 0.15rem;
+  max-width: 0;
+  overflow: hidden;
+  transform: translateX(-4px);
+  transition: opacity .2s ease, transform .2s ease, max-width .2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .card:hover .card__cta,
 .card:focus-visible .card__cta {
   opacity: 1;
-  transform: translateY(0);
+  max-width: 96px;
+  transform: translateX(0);
 }
 
 /* Modal */
@@ -1027,7 +1049,7 @@ section.skills.frosted-pane {
 @media (max-width: 640px) {
   .grid.uniform-grid { grid-template-columns: 1fr; }
   .modal-gallery .bento { column-count: 1; }
-  .card__cta { opacity: 1; transform: none; }
+  .card__cta { opacity: 1; max-width: 96px; transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -225,18 +225,21 @@
       "gallery": []
     },
     {
-      "title": "Rajas - Bhansal",
+      "title": "Bhansal",
       "description": "Completed studio project in collaboration with Rajas.",
       "status": "Completed",
-      "details": {},
+      "details": {
+        "collaboration": "Rajas"
+      },
       "gallery": []
     },
     {
-      "title": "Rajas - Vasco Apartment 1",
-      "description": "Completed residential apartment project in Vasco.",
+      "title": "Vasco Apartment 1",
+      "description": "Completed residential apartment project in Vasco in collaboration with Rajas.",
       "status": "Completed",
       "details": {
-        "location": "Vasco, Goa, India"
+        "location": "Vasco, Goa, India",
+        "collaboration": "Rajas"
       },
       "gallery": []
     },
@@ -305,20 +308,22 @@
       "gallery": []
     },
     {
-      "title": "Rajas - Kamat840 Vasco",
+      "title": "Kamat840 Vasco",
       "description": "Active studio project in Vasco in collaboration with Rajas.",
       "status": "Active",
       "details": {
-        "location": "Vasco, Goa, India"
+        "location": "Vasco, Goa, India",
+        "collaboration": "Rajas"
       },
       "gallery": []
     },
     {
-      "title": "Rajas - Nitesh Desai",
+      "title": "Nitesh Desai",
       "description": "Active studio project in collaboration with Rajas.",
       "status": "Active",
       "details": {
-        "duration": "Design Development"
+        "duration": "Design Development",
+        "collaboration": "Rajas"
       },
       "gallery": []
     }
