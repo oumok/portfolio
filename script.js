@@ -462,7 +462,7 @@ function initSectionObserver() {
     });
   }, { root: null, rootMargin: '-35% 0px -55% 0px', threshold: 0 });
 
-  qsa('#skills, main .section.frosted-pane').forEach(section => observer.observe(section));
+  qsa('main .section.frosted-pane').forEach(section => observer.observe(section));
 }
 
 /* Event wiring */
@@ -623,31 +623,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const slug = window.location.hash.slice('#project='.length);
       openProjectBySlug(slug, false);
     }
-  })();
-
-  // Init Skill Meters
-  (function initSkillMeters() {
-    const skillsSection = document.getElementById('skills');
-    if (!skillsSection) return;
-    const items = skillsSection.querySelectorAll('.skill-circle');
-    items.forEach(it => { it.style.setProperty('--deg', '0deg'); });
-
-    const io = new IntersectionObserver((entries, obs) => {
-      entries.forEach(en => {
-        if (en.isIntersecting) {
-          items.forEach(it => {
-            const pct = Number(it.getAttribute('data-percent') || 0);
-            const deg = Math.round((pct / 100) * 360);
-            requestAnimationFrame(() => {
-              it.style.setProperty('--deg', deg + 'deg');
-              it.classList.add('animated');
-            });
-          });
-          obs.disconnect();
-        }
-      });
-    }, { threshold: 0.25 });
-    io.observe(skillsSection);
   })();
 
   // Init Experience Ticker
