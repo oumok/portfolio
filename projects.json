@@ -4,46 +4,47 @@
       "title": "Sunset Getaway Office",
       "description": "Designed a workspace that brings the brand’s tropical, sunset-driven event identity into everyday experience.",
       "thumbnail": "images/architecture/sunset/sunsetcover.jpg",
+      "status": "Completed",
+      "year": "2023",
       "details": {
         "location": "Goa, India",
         "area": "130 sq m",
         "client": "Sunset Getaways",
         "duration": "3 Months (Design + Build)",
         "software": ["AutoCAD", "SketchUp", "Enscape", "Photoshop"],
-        "scope": ["Concept Design", "3D Visualization", "Construction Drawings", "Site Supervision","Sourcing"]
+        "scope": ["Concept Design", "3D Visualization", "Construction Drawings", "Site Supervision", "Sourcing"]
       },
       "gallery": [
         {
-			
           "group": "Renders",
           "images": [
-        { "src": "images/architecture/sunset/sunset2.jpg", "caption": "Exploded axonometric showing layout." },
-        { "src": "images/architecture/sunset/sunset1.jpg", "caption": "Accounts section." },
-        { "src": "images/architecture/sunset/sunset3.jpg", "caption": "Work section." },
-        { "src": "images/architecture/sunset/sunset4.jpg", "caption": "Fun zone / Informal meetings zone." },
-        { "src": "images/architecture/sunset/sunset5.jpg", "caption": "Fun zone / Informal meetings zone." },
-        { "src": "images/architecture/sunset/sunset6.jpg", "caption": "Entrance axis, Standing discussion table." },
-        { "src": "images/architecture/sunset/sunset7.jpg", "caption": "Workspaces."}
+            { "src": "images/architecture/sunset/sunset2.jpg", "caption": "Exploded axonometric showing layout." },
+            { "src": "images/architecture/sunset/sunset1.jpg", "caption": "Accounts section." },
+            { "src": "images/architecture/sunset/sunset3.jpg", "caption": "Work section." },
+            { "src": "images/architecture/sunset/sunset4.jpg", "caption": "Fun zone / Informal meetings zone." },
+            { "src": "images/architecture/sunset/sunset5.jpg", "caption": "Fun zone / Informal meetings zone." },
+            { "src": "images/architecture/sunset/sunset6.jpg", "caption": "Entrance axis, Standing discussion table." },
+            { "src": "images/architecture/sunset/sunset7.jpg", "caption": "Workspaces." }
           ]
         },
         {
           "group": "Live Photos",
           "images": [
-	  { "src": "images/architecture/sunset/sunsetlive1.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive2.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive3.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive4.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive5.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive6.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive7.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive8.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive9.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive10.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive11.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive12.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive13.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive14.jpg", "caption": "Live photos." },
-	  { "src": "images/architecture/sunset/sunsetlive15.jpg", "caption": "Live photos." }
+            { "src": "images/architecture/sunset/sunsetlive1.jpg", "caption": "Live photo 1." },
+            { "src": "images/architecture/sunset/sunsetlive2.jpg", "caption": "Live photo 2." },
+            { "src": "images/architecture/sunset/sunsetlive3.jpg", "caption": "Live photo 3." },
+            { "src": "images/architecture/sunset/sunsetlive4.jpg", "caption": "Live photo 4." },
+            { "src": "images/architecture/sunset/sunsetlive5.jpg", "caption": "Live photo 5." },
+            { "src": "images/architecture/sunset/sunsetlive6.jpg", "caption": "Live photo 6." },
+            { "src": "images/architecture/sunset/sunsetlive7.jpg", "caption": "Live photo 7." },
+            { "src": "images/architecture/sunset/sunsetlive8.jpg", "caption": "Live photo 8." },
+            { "src": "images/architecture/sunset/sunsetlive9.jpg", "caption": "Live photo 9." },
+            { "src": "images/architecture/sunset/sunsetlive10.jpg", "caption": "Live photo 10." },
+            { "src": "images/architecture/sunset/sunsetlive11.jpg", "caption": "Live photo 11." },
+            { "src": "images/architecture/sunset/sunsetlive12.jpg", "caption": "Live photo 12." },
+            { "src": "images/architecture/sunset/sunsetlive13.jpg", "caption": "Live photo 13." },
+            { "src": "images/architecture/sunset/sunsetlive14.jpg", "caption": "Live photo 14." },
+            { "src": "images/architecture/sunset/sunsetlive15.jpg", "caption": "Live photo 15." }
           ]
         }
       ]
@@ -52,6 +53,7 @@
       "title": "Bloom & Brew kiosk",
       "description": "Compact roadside coffee kiosk designed for a salon lounge and commuters.",
       "thumbnail": "images/architecture/bb/bbcover.jpg",
+      "status": "Completed",
       "details": {
         "location": "Porvorim-Goa, India",
         "area": "6 sq m",
@@ -69,7 +71,7 @@
             { "src": "images/architecture/bb/bb3.jpg", "caption": "Kiosk sectional illustration." },
             { "src": "images/architecture/bb/bb4.jpg", "caption": "Exploded isometric view." },
             { "src": "images/architecture/bb/bb5.jpg", "caption": "Kiosk front elevation render." },
-            { "src": "images/architecture/bb/bb6.jpg", "caption": "Kiosk Side elevation render." },
+            { "src": "images/architecture/bb/bb6.jpg", "caption": "Kiosk side elevation render." },
             { "src": "images/architecture/bb/bb7.jpg", "caption": "Kiosk movement mapping." },
             { "src": "images/architecture/bb/bb8.jpg", "caption": "Kiosk interior elevation (menu wall)." },
             { "src": "images/architecture/bb/bb9.jpg", "caption": "Kiosk interior elevation (entrance side)." },
@@ -82,7 +84,8 @@
         {
           "group": "Live Photos",
           "images": [
-            { "src": "images/architecture/bb/bblive1.jpg", "caption": "Completed structure." }
+            { "src": "images/architecture/bb/bblive1.jpg", "caption": "Completed structure." },
+            { "src": "images/architecture/bb/bblive2.jpg", "caption": "Completed structure." }
           ]
         }
       ]
@@ -91,11 +94,12 @@
       "title": "Benaulim house",
       "description": "Compact 1BHK house converted to a 2BHK, maximizing space in a modern Goan aesthetic.",
       "thumbnail": "images/architecture/benaulim/benaulimcover.jpg",
-	        "details": {
+      "status": "Completed",
+      "details": {
         "location": "Porvorim-Goa, India",
         "area": "46 sq m",
         "client": "Tania & Caje",
-        "duration": "In - Progress",
+        "duration": "Handover (Completed)",
         "software": ["AutoCAD", "SketchUp", "Enscape", "Photoshop"],
         "scope": ["Concept Design", "3D Visualization", "Construction Drawings", "Site Supervision"]
       },
@@ -112,14 +116,14 @@
             { "src": "images/architecture/benaulim/benaulim7.jpg", "caption": "Bedroom area render." }
           ]
         },
-		{
+        {
           "group": "Live Photos",
           "images": [
             { "src": "images/architecture/benaulim/benaulimlive1.jpg", "caption": "Exterior context." },
-			{ "src": "images/architecture/benaulim/benaulimlive2.jpg", "caption": "Window exterior style." },
-			{ "src": "images/architecture/benaulim/benaulimlive3.jpg", "caption": "Exterior context." },
-			{ "src": "images/architecture/benaulim/benaulimlive4.jpg", "caption": "Work in progress." },
-			{ "src": "images/architecture/benaulim/benaulimlive5.jpg", "caption": "Work in progress." }
+            { "src": "images/architecture/benaulim/benaulimlive2.jpg", "caption": "Window exterior style." },
+            { "src": "images/architecture/benaulim/benaulimlive3.jpg", "caption": "Exterior context." },
+            { "src": "images/architecture/benaulim/benaulimlive4.jpg", "caption": "Work in progress." },
+            { "src": "images/architecture/benaulim/benaulimlive5.jpg", "caption": "Work in progress." }
           ]
         }
       ]
@@ -128,12 +132,14 @@
       "title": "Serendipity installation",
       "description": "Wayfinder + functional art installation for MOLD magazine at Serendipity Arts Festival 2024.",
       "thumbnail": "images/architecture/serendipity24/saf24cover.jpg",
-	        "details": {
+      "status": "Completed",
+      "year": "2024",
+      "details": {
         "location": "ESG-Goa, India",
         "client": "Serendipity Arts Festival & MOLD",
         "duration": "1 Month (Design + Build)",
-        "software": ["AutoCAD", "SketchUp", "Fusion360", "Photoshop", "Rhino", "3D-Printing", "modelling & Prototyping"],
-        "scope": ["Concept Design", "3D Visualization", "Construction Drawings", "Installtion & Supervision"]
+        "software": ["AutoCAD", "SketchUp", "Fusion360", "Photoshop", "Rhino", "3D-Printing", "Modelling & Prototyping"],
+        "scope": ["Concept Design", "3D Visualization", "Construction Drawings", "Installation & Supervision"]
       },
       "gallery": [
         {
@@ -150,7 +156,7 @@
         {
           "group": "Renders & Diagrams",
           "images": [
-		    { "src": "images/architecture/serendipity24/saf1.jpg", "caption": "Concept visual for installation." },
+            { "src": "images/architecture/serendipity24/saf1.jpg", "caption": "Concept visual for installation." },
             { "src": "images/architecture/serendipity24/saf2.jpg", "caption": "Assembly layout." },
             { "src": "images/architecture/serendipity24/saf3.jpg", "caption": "Structural frame detail." },
             { "src": "images/architecture/serendipity24/saf10.jpg", "caption": "Layer wise plan." },
@@ -166,7 +172,8 @@
       "title": "Chaiyo Tinto",
       "description": "A concept for small all day bar.",
       "thumbnail": "images/architecture/tinto/tintocover.jpg",
-	        "details": {
+      "status": "Concept",
+      "details": {
         "location": "Taligao-Goa, India",
         "area": "45 sq m",
         "client": "Concept",
@@ -187,6 +194,133 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Cremeux Colva",
+      "description": "Interior design project for Cremeux outlet in Colva, Goa.",
+      "status": "Completed",
+      "phase": "Handover",
+      "details": {
+        "location": "Colva, Goa, India",
+        "scope": ["Interior Design"]
+      },
+      "gallery": []
+    },
+    {
+      "title": "Cremeux Candolim",
+      "description": "Retail interior project for Cremeux outlet in Candolim, Goa.",
+      "status": "Completed",
+      "details": {
+        "location": "Candolim, Goa, India"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Cremeux Corlim",
+      "description": "Retail interior project for Cremeux outlet in Corlim, Goa.",
+      "status": "Completed",
+      "details": {
+        "location": "Corlim, Goa, India"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Rajas - Bhansal",
+      "description": "Completed studio project in collaboration with Rajas.",
+      "status": "Completed",
+      "details": {},
+      "gallery": []
+    },
+    {
+      "title": "Rajas - Vasco Apartment 1",
+      "description": "Completed residential apartment project in Vasco.",
+      "status": "Completed",
+      "details": {
+        "location": "Vasco, Goa, India"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Lectrix Showroom Margao",
+      "description": "EV showroom interior design in Margao, currently in design development.",
+      "status": "Active",
+      "phase": "Design Development",
+      "details": {
+        "location": "Margao, Goa, India",
+        "duration": "In Progress (Design Development)"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Room Renovation - Manerikar House",
+      "description": "Residential room renovation project, currently in working drawings.",
+      "status": "Active",
+      "phase": "Working Drawings",
+      "details": {
+        "location": "Goa, India",
+        "duration": "Working Drawings"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Om Hardware Store - Gogol",
+      "description": "Hardware retail store design in Gogol, currently in concept stage.",
+      "status": "Active",
+      "phase": "Concept",
+      "details": {
+        "location": "Gogol, Goa, India",
+        "duration": "Concept Stage"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Boheme - Morjim",
+      "description": "Upcoming hospitality & spatial design project in Morjim.",
+      "status": "Active",
+      "phase": "Brief",
+      "details": {
+        "location": "Morjim, Goa, India",
+        "duration": "Brief Stage"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Prabhu House",
+      "description": "Residential concept & interior project in Nirankal.",
+      "status": "Active",
+      "phase": "Brief",
+      "details": {
+        "location": "Nirankal, Goa, India",
+        "duration": "Brief Stage"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Nuvem House",
+      "description": "Active residential project in Nuvem, Goa.",
+      "status": "Active",
+      "details": {
+        "location": "Nuvem, Goa, India"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Rajas - Kamat840 Vasco",
+      "description": "Active studio project in Vasco in collaboration with Rajas.",
+      "status": "Active",
+      "details": {
+        "location": "Vasco, Goa, India"
+      },
+      "gallery": []
+    },
+    {
+      "title": "Rajas - Nitesh Desai",
+      "description": "Active studio project in collaboration with Rajas.",
+      "status": "Active",
+      "details": {
+        "duration": "Design Development"
+      },
+      "gallery": []
     }
   ],
 
@@ -195,21 +329,22 @@
       "title": "Mirzapur - The film sets",
       "description": "Production design for a period drama, focusing on authentic detailing and environment creation.",
       "thumbnail": "images/production/mirzapur/mtfcover.jpg",
+      "status": "Completed",
       "gallery": [
-                {
+        {
           "group": "Vidhyanchal mohotsav",
           "images": [
-           { "src": "images/production/mirzapur/vidhyanchal1.jpg", "caption": "Tripathi haveli set." },
-            { "src": "images/production/mirzapur/vidhyanchal2.jpg", "caption": "Tripathi haveli set." },
-            { "src": "images/production/mirzapur/vidhyanchal3.jpg", "caption": "Tripathi haveli set." },
-           { "src": "images/production/mirzapur/vidhyanchal4.jpg", "caption": "Tripathi haveli set." },
-            { "src": "images/production/mirzapur/vidhyanchal5.jpg", "caption": "Tripathi haveli set." },
-            { "src": "images/production/mirzapur/vidhyanchal6.jpg", "caption": "Tripathi haveli set." },
-            { "src": "images/production/mirzapur/vidhyanchal7.jpg", "caption": "Tripathi haveli set." },
-            { "src": "images/production/mirzapur/vidhyanchal8.jpg", "caption": "Tripathi haveli set." }
+            { "src": "images/production/mirzapur/vidhyanchal1.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal2.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal3.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal4.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal5.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal6.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal7.jpg", "caption": "Vidhyanchal mohotsav set." },
+            { "src": "images/production/mirzapur/vidhyanchal8.jpg", "caption": "Vidhyanchal mohotsav set." }
           ]
         },
-	   {
+        {
           "group": "Tripathi haveli",
           "images": [
             { "src": "images/production/mirzapur/mtf1.jpg", "caption": "Tripathi haveli set." },
@@ -221,12 +356,28 @@
             { "src": "images/production/mirzapur/mtf7.jpg", "caption": "Tripathi haveli set." }
           ]
         },
-        	   {
+        {
           "group": "Cultural ground",
           "images": [
             { "src": "images/production/mirzapur/mtf8.jpg", "caption": "Cultural ground set." },
             { "src": "images/production/mirzapur/mtf9.jpg", "caption": "Cultural ground set." },
             { "src": "images/production/mirzapur/mtf10.jpg", "caption": "Cultural ground set." }
+          ]
+        },
+        {
+          "group": "Pakka set",
+          "images": [
+            { "src": "images/production/mirzapur/pakka1.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka2.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka3.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka4.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka5.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka6.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka7.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka8.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka9.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka10.jpg", "caption": "Pakka set." },
+            { "src": "images/production/mirzapur/pakka11.jpg", "caption": "Pakka set." }
           ]
         }
       ]
@@ -238,20 +389,21 @@
       "title": "Ant Bait Station",
       "description": "3D-Printable product for a company focused on user refillable, cleanable and sustainable design.",
       "thumbnail": "images/product/antbait/antbaitcover.jpg",
-	  	  	        "details": {
+      "status": "Completed",
+      "details": {
         "client": "Gaiagen Technologies Private Limited",
         "duration": "3 months",
-        "software": ["Fusion 360", "Autocad", "Photoshop"],
+        "software": ["Fusion 360", "AutoCAD", "Photoshop"],
         "scope": ["Concept Design", "3D Visualization", "Ideation", "3D modelling"]
       },
       "gallery": [
         {
           "group": "Renders",
           "images": [
-            { "src": "images/product/antbait/antbait1.jpg", "caption": "" },
-            { "src": "images/product/antbait/antbait2.jpg", "caption": "" },
-            { "src": "images/product/antbait/antbait3.jpg", "caption": "" },
-            { "src": "images/product/antbait/antbait4.jpg", "caption": "" }
+            { "src": "images/product/antbait/antbait1.jpg", "caption": "Ant bait station render 1." },
+            { "src": "images/product/antbait/antbait2.jpg", "caption": "Ant bait station render 2." },
+            { "src": "images/product/antbait/antbait3.jpg", "caption": "Ant bait station render 3." },
+            { "src": "images/product/antbait/antbait4.jpg", "caption": "Ant bait station render 4." }
           ]
         }
       ]
@@ -263,12 +415,16 @@
       "title": "Interior makeovers",
       "description": "Quick beautifications of section / small projects.",
       "thumbnail": "images/freelance/interior/interiorcover.jpg",
+      "status": "Completed",
       "gallery": [
         {
           "group": "Live Photos",
           "images": [
-            { "src": "images/freelance/interior/bar51/b51-1.jpg", "caption": "" },
-            { "src": "images/freelance/interior/bar51/b51-2.jpg", "caption": "" }
+            { "src": "images/freelance/interior/bar51/b51-1.jpg", "caption": "Bar 51 interior makeover." },
+            { "src": "images/freelance/interior/bar51/b51-2.jpg", "caption": "Bar 51 interior makeover." },
+            { "src": "images/freelance/interior/bar51/b51-3.jpg", "caption": "Bar 51 interior makeover." },
+            { "src": "images/freelance/interior/bar51/b51-4.jpg", "caption": "Bar 51 interior makeover." },
+            { "src": "images/freelance/interior/bar51/b51-5.jpg", "caption": "Bar 51 interior makeover." }
           ]
         }
       ]
@@ -277,34 +433,43 @@
       "title": "Photography / Aerials",
       "description": "Photography, Videography, Drone shoots.",
       "thumbnail": "images/freelance/photos/photoscover.jpg",
+      "status": "Completed",
       "gallery": [
         {
-          "group": "Photos",
+          "group": "Abstract",
           "images": [
-            { "src":         "images/freelance/photos/abstract/abs1.jpg", "caption": "" },
-            { "src":         "images/freelance/photos/abstract/abs2.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs3.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs4.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs5.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs6.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs7.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs8.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs9.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs10.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/abstract/abs11.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/aerial/aerial1.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/aerial/aerial2.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/aerial/aerial3.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/cat1.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/cat2.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/cat3.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/cat4.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/cat5.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/dog1.jpg", "caption": "" },			
-			{ "src":         "images/freelance/photos/portraits/dog2.jpg", "caption": "" },
-			{ "src":         "images/freelance/photos/portraits/dog3.jpg", "caption": "" }
-			
-			
+            { "src": "images/freelance/photos/abstract/abs1.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs2.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs3.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs4.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs5.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs6.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs7.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs8.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs9.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs10.jpg", "caption": "Abstract photography." },
+            { "src": "images/freelance/photos/abstract/abs11.jpg", "caption": "Abstract photography." }
+          ]
+        },
+        {
+          "group": "Aerial",
+          "images": [
+            { "src": "images/freelance/photos/aerial/aerial1.jpg", "caption": "Aerial photography." },
+            { "src": "images/freelance/photos/aerial/aerial2.jpg", "caption": "Aerial photography." },
+            { "src": "images/freelance/photos/aerial/aerial3.jpg", "caption": "Aerial photography." }
+          ]
+        },
+        {
+          "group": "Portraits",
+          "images": [
+            { "src": "images/freelance/photos/portraits/cat1.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/cat2.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/cat3.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/cat4.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/cat5.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/dog1.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/dog2.jpg", "caption": "Portrait." },
+            { "src": "images/freelance/photos/portraits/dog3.jpg", "caption": "Portrait." }
           ]
         }
       ]
@@ -313,33 +478,33 @@
       "title": "3D renderings",
       "description": "Renders for events and sets.",
       "thumbnail": "images/freelance/3d/3dcover.jpg",
+      "status": "Completed",
       "gallery": [
         {
           "group": "Jawa",
           "images": [
-            { "src": "images/freelance/3d/jawa/jawa1.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa2.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa3.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa4.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa5.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa6.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa7.jpg", "caption": "" },
-            { "src": "images/freelance/3d/jawa/jawa8.jpg", "caption": "" }
+            { "src": "images/freelance/3d/jawa/jawa1.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa2.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa3.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa4.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa5.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa6.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa7.jpg", "caption": "Jawa event render." },
+            { "src": "images/freelance/3d/jawa/jawa8.jpg", "caption": "Jawa event render." }
           ]
         },
-		        {
+        {
           "group": "MTF",
           "images": [
-            { "src": "images/freelance/3d/mtf/mtf1.jpg", "caption": "" },
-            { "src": "images/freelance/3d/mtf/mtf2.jpg", "caption": "" },
-            { "src": "images/freelance/3d/mtf/mtf3.jpg", "caption": "" },
-            { "src": "images/freelance/3d/mtf/mtf4.jpg", "caption": "" },
-            { "src": "images/freelance/3d/mtf/mtf5.jpg", "caption": "" },
-            { "src": "images/freelance/3d/mtf/mtf6.jpg", "caption": "" }
+            { "src": "images/freelance/3d/mtf/mtf1.jpg", "caption": "MTF render." },
+            { "src": "images/freelance/3d/mtf/mtf2.jpg", "caption": "MTF render." },
+            { "src": "images/freelance/3d/mtf/mtf3.jpg", "caption": "MTF render." },
+            { "src": "images/freelance/3d/mtf/mtf4.jpg", "caption": "MTF render." },
+            { "src": "images/freelance/3d/mtf/mtf5.jpg", "caption": "MTF render." },
+            { "src": "images/freelance/3d/mtf/mtf6.jpg", "caption": "MTF render." }
           ]
         }
       ]
     }
   ]
 }
-
