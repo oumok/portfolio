@@ -10,7 +10,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-NYP8SS9V8F', { 'anonymize_ip': true }); // Keep anonymize_ip for privacy
+    gtag('config', 'G-NYP8SS9V8F', { 'anonymize_ip': true });
   </script>
   <script src="background.js" defer></script>
   <meta name="google-site-verification" content="Br916XzFARHLlQ_ah6-aMY7V3n1EJe_Xf0NLtrh9g5k" />
@@ -18,92 +18,130 @@
 <body>
   <header id="landing" class="landing">
     <div class="intro">
-      
       <div class="intro__left">
         <img src="images/profile.jpg" alt="Oum Kuvelkar" class="intro__photo">
         <p class="intro__description-punchline">Spaces. Stories. Beautifully built.</p>
         <div class="intro__description">
           <p>Where design meets technology — and spaces become experiences.</p>
-          <p>Architecture, product & production design crafted with intention and obsession.</p>
+          <p>Architecture, product &amp; production design crafted with intention and obsession.</p>
         </div>
       </div>
 
       <div class="intro__right">
         <p class="intro__cover-text">Designer · Maker · Thinker</p>
         <h1 class="intro__name">Oum Kuvelkar</h1>
-        <nav class="intro__nav">
+        <nav class="intro__nav" aria-label="Portfolio sections">
           <a href="#architecture" class="chip">Architecture</a>
           <a href="#production" class="chip">Production Design</a>
           <a href="#product" class="chip">Product Design</a>
-          <a href="https://drive.google.com/drive/folders/1K9Hwl2-mKDw9o_KwfkjBg42A5Wtr9e3R?usp=sharing" class="chip" target="_blank" rel="noopener">PDF portfolio</a>
+          <a href="#freelance" class="chip">Freelance</a>
+          <a href="https://drive.google.com/drive/folders/1K9Hwl2-mKDw9o_KwfkjBg42A5Wtr9e3R?usp=sharing" class="chip chip--accent" target="_blank" rel="noopener">PDF portfolio ↗</a>
         </nav>
+        <a href="#projects-toolbar" class="scroll-cue" aria-label="Scroll to explore work">
+          <span>Explore work</span>
+          <span class="scroll-cue__arrow" aria-hidden="true">↓</span>
+        </a>
       </div>
-      
     </div>
   </header>
 
   <nav id="sticky-nav" class="sticky-nav" aria-label="Main navigation">
-    <a href="#architecture" class="chip">Architecture</a>
-    <a href="#production" class="chip">Production Design</a>
-    <a href="#product" class="chip">Product Design</a>
+    <a href="#landing" class="sticky-nav__brand">Oum Kuvelkar</a>
+    <div class="sticky-nav__links">
+      <a href="#architecture" class="chip">Architecture</a>
+      <a href="#production" class="chip">Production Design</a>
+      <a href="#product" class="chip">Product Design</a>
+      <a href="#freelance" class="chip">Freelance</a>
+      <a href="https://drive.google.com/drive/folders/1K9Hwl2-mKDw9o_KwfkjBg42A5Wtr9e3R?usp=sharing" class="chip chip--accent" target="_blank" rel="noopener">PDF ↗</a>
+    </div>
   </nav>
 
-  <section id="skills" class="section skills frosted-pane" aria-labelledby="skills-title">
-    <h2 id="skills-title" class="section__title">Skills</h2>
-
-    <div class="skills-row" aria-hidden="false">
-      <div class="skill-circle" data-percent="95" title="AutoCAD — 95%">
-        <img src="images/logos/autocad.png" alt="AutoCAD logo">
-      </div>
-      <div class="skill-circle" data-percent="80" title="Photoshop — 80%">
-        <img src="images/logos/photoshop.png" alt="Photoshop logo">
-      </div>
-      <div class="skill-circle" data-percent="90" title="SketchUp — 90%">
-        <img src="images/logos/sketchup.png" alt="SketchUp logo">
-      </div>
-      <div class="skill-circle" data-percent="30" title="Rhino — 30%">
-        <img src="images/logos/rhino.png" alt="Rhino logo">
-      </div>
-      <div class="skill-circle" data-percent="50" title="Revit — 50%">
-        <img src="images/logos/revit.png" alt="Revit logo">
-      </div>
-      <div class="skill-circle" data-percent="60" title="CorelDRAW — 60%">
-        <img src="images/logos/coreldraw.png" alt="CorelDRAW logo">
-      </div>
-    </div>
-
+  <section id="skills" class="skills-strip" aria-label="Disciplines and tools">
     <div id="experience-scroll" class="experience-scroll" aria-hidden="false">
       <div class="scroll-content">
         Space design • Experience design • Architecture • Interior design • Product design • 3D printing • Laser CNC • 2D Animation
       </div>
     </div>
+
+    <div class="skills-icons" aria-label="Software tools">
+      <div class="skill-icon" title="AutoCAD">
+        <img src="images/logos/autocad.png" alt="AutoCAD">
+      </div>
+      <div class="skill-icon" title="Photoshop">
+        <img src="images/logos/photoshop.png" alt="Photoshop">
+      </div>
+      <div class="skill-icon" title="SketchUp">
+        <img src="images/logos/sketchup.png" alt="SketchUp">
+      </div>
+      <div class="skill-icon" title="Rhino">
+        <img src="images/logos/rhino.png" alt="Rhino">
+      </div>
+      <div class="skill-icon" title="Revit">
+        <img src="images/logos/revit.png" alt="Revit">
+      </div>
+      <div class="skill-icon" title="CorelDRAW">
+        <img src="images/logos/coreldraw.png" alt="CorelDRAW">
+      </div>
+    </div>
   </section>
 
   <main>
-    <section id="architecture" class="section frosted-pane">
-      <h2 class="section__title">Architecture</h2>
+    <section id="projects-toolbar" class="projects-toolbar frosted-pane" aria-label="Filter and search projects">
+      <div class="toolbar__row">
+        <div class="search-box">
+          <span class="search-box__icon" aria-hidden="true">⌕</span>
+          <input id="project-search" type="search" placeholder="Search projects, locations, software…" autocomplete="off" aria-label="Search projects">
+          <button id="search-clear" class="search-box__clear hidden" type="button" aria-label="Clear search">×</button>
+        </div>
+
+        <div class="filter-pills" role="group" aria-label="Filter projects by status">
+          <button class="filter-pill active" data-filter="all" type="button">All</button>
+          <button class="filter-pill" data-filter="featured" type="button">With gallery</button>
+          <button class="filter-pill" data-filter="Completed" type="button">Completed</button>
+          <button class="filter-pill" data-filter="Active" type="button">Active</button>
+          <button class="filter-pill" data-filter="Concept" type="button">Concept</button>
+        </div>
+      </div>
+      <p id="results-summary" class="results-summary" aria-live="polite"></p>
+    </section>
+
+    <div id="empty-filter-state" class="empty-filter-state frosted-pane hidden" role="status">
+      <p>No projects match your current search or filter.</p>
+      <button id="reset-filters" class="chip" type="button">Reset filters</button>
+    </div>
+
+    <section id="architecture" class="section frosted-pane" data-category="architecture">
+      <div class="section__header">
+        <h2 class="section__title">Architecture &amp; Interiors <span class="section__count" id="architecture-count"></span></h2>
+      </div>
       <div id="architecture-grid" class="grid uniform-grid"></div>
     </section>
 
-    <section id="production" class="section frosted-pane">
-      <h2 class="section__title">Production Design</h2>
+    <section id="production" class="section frosted-pane" data-category="production">
+      <div class="section__header">
+        <h2 class="section__title">Production Design <span class="section__count" id="production-count"></span></h2>
+      </div>
       <div id="production-grid" class="grid uniform-grid"></div>
     </section>
 
-    <section id="product" class="section frosted-pane">
-      <h2 class="section__title">Product Design</h2>
+    <section id="product" class="section frosted-pane" data-category="product">
+      <div class="section__header">
+        <h2 class="section__title">Product Design <span class="section__count" id="product-count"></span></h2>
+      </div>
       <div id="product-grid" class="grid uniform-grid"></div>
     </section>
 
-    <section id="freelance" class="section frosted-pane">
-      <h2 class="section__title">Freelance gigs</h2>
+    <section id="freelance" class="section frosted-pane" data-category="freelance">
+      <div class="section__header">
+        <h2 class="section__title">Freelance gigs <span class="section__count" id="freelance-count"></span></h2>
+      </div>
       <div id="freelance-grid" class="grid uniform-grid"></div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="footer__content">
-      <span>© 2024 Oum Kuvelkar</span>
+      <span>© 2026 Oum Kuvelkar</span>
       <div class="footer__socials">
         <a href="https://github.com/oumok" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
         <a href="https://www.linkedin.com/in/oum-kuvelkar" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
@@ -112,40 +150,61 @@
     </div>
   </footer>
 
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
   <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
     <div class="modal__panel" role="document" aria-modal="true">
-      <button class="modal__close" id="modal-close" aria-label="Close project">×</button>
-      
-      <div class="modal__info-container">
+      <div class="modal__topbar">
+        <div class="modal__meta">
+          <span id="modal-category-badge" class="badge badge--subtle"></span>
+          <span id="modal-status-badge" class="badge hidden"></span>
+        </div>
+        <div class="modal__actions">
+          <button id="modal-copy-link" class="modal__icon-btn" type="button" title="Copy link to project" aria-label="Copy link to project">Link</button>
+          <button class="modal__close" id="modal-close" type="button" aria-label="Close project">×</button>
+        </div>
+      </div>
+
+      <div id="modal-info-container" class="modal__info-container">
         <div class="modal__info-left">
           <h3 id="modal-title" class="modal__title"></h3>
           <p id="modal-description" class="modal__desc"></p>
         </div>
-        <div class="modal__info-right">
+        <div id="modal-info-right" class="modal__info-right">
           <h4>Project Details</h4>
           <ul id="modal-details-list" class="modal__details-list">
             <li id="modal-detail-location"></li>
             <li id="modal-detail-area"></li>
             <li id="modal-detail-client"></li>
+            <li id="modal-detail-collaboration"></li>
             <li id="modal-detail-duration"></li>
+            <li id="modal-detail-phase"></li>
             <li id="modal-detail-software"></li>
             <li id="modal-detail-scope"></li>
           </ul>
         </div>
       </div>
-      
+
       <div id="modal-tabs" class="modal__tabs" role="tablist" aria-label="Project tabs"></div>
 
       <div id="modal-gallery" class="modal-gallery" aria-live="polite"></div>
+
+      <div class="modal__footer-nav">
+        <button id="modal-prev-project" class="modal-nav-btn" type="button">← Previous project</button>
+        <button id="modal-next-project" class="modal-nav-btn" type="button">Next project →</button>
+      </div>
     </div>
   </div>
 
-  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
-    <button class="lightbox__close" id="lightbox-close" aria-label="Close image">×</button>
-    <button class="lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Previous image">❮</button>
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close image">×</button>
+    <button class="lightbox__nav lightbox__prev" id="lightbox-prev" type="button" aria-label="Previous image">❮</button>
     <img id="lightbox-img" alt="Enlarged project image" />
-    <button class="lightbox__nav lightbox__next" id="lightbox-next" aria-label="Next image">❯</button>
-    <div id="lightbox-caption" class="lightbox__caption"></div>
+    <button class="lightbox__nav lightbox__next" id="lightbox-next" type="button" aria-label="Next image">❯</button>
+    <div class="lightbox__meta">
+      <span id="lightbox-counter" class="lightbox__counter"></span>
+      <div id="lightbox-caption" class="lightbox__caption"></div>
+    </div>
   </div>
 
   <script id="projects-data" type="application/json">

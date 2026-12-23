@@ -1,4 +1,5 @@
 (() => {
+  const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const canvas = document.createElement("canvas");
   canvas.id = "shapeCanvas";
   Object.assign(canvas.style, {
@@ -21,17 +22,18 @@
   const stars = Array.from({ length: 100 }, () => ({
     x: Math.random() * width,
     y: Math.random() * height,
-    size: Math.random() * 2 + 1,
-    speed: Math.random() * 0.2 + 0.05
+    size: Math.random() * 1.8 + 0.8,
+    speed: prefersReducedMotion ? 0 : Math.random() * 0.18 + 0.04
   }));
 
-  // --- Falling shapes (building blocks) ---
+  // --- Subtle building blocks (only on empty background clicks) ---
+  const MAX_SHAPES = 35;
   const shapes = [];
   let cursorShape = null;
   const shapeTypes = ["square", "circle", "triangle", "rect"];
 
   function createShape(x, y, type = null) {
-    const size = 30 + Math.random() * 20;
+    const size = 26 + Math.random() * 18;
     return {
       x,
       y,
@@ -42,9 +44,9 @@
     };
   }
 
-  function drawShape(s, alpha = 1) {
+  function drawShape(s, alpha = 0.16) {
     ctx.globalAlpha = alpha;
-    ctx.fillStyle = "#eee";
+    ctx.fillStyle = "#c7b299";
     ctx.beginPath();
     switch (s.type) {
       case "square":
@@ -67,19 +69,23 @@
     ctx.globalAlpha = 1;
   }
 
-  // --- Cursor follower ---
   document.addEventListener("mousemove", e => {
+    if (prefersReducedMotion) return;
     cursorShape = createShape(e.clientX, e.clientY);
   });
 
-  // --- Place shape on click ---
+  // Ignore clicks inside interactive elements or overlays
   document.addEventListener("click", e => {
-    if (!cursorShape) return;
-    const newShape = createShape(e.clientX, e.clientY, cursorShape.type);
-    shapes.push(newShape);
+    if (prefersReducedMotion || !cursorShape) return;
+    const interactive = e.target.closest(
+      "a, button, input, .card, .modal, .lightbox, .sticky-nav, .frosted-pane"
+    );
+    if (interactive) return;
+
+    if (shapes.length >= MAX_SHAPES) shapes.shift();
+    shapes.push(createShape(e.clientX, e.clientY, cursorShape.type));
   });
 
-  // --- Physics update ---
   function updateShapes() {
     const gravity = 0.4;
     shapes.forEach(s => {
@@ -87,14 +93,12 @@
         s.vy += gravity;
         s.y += s.vy;
 
-        // Check collision with ground
         if (s.y + s.size / 2 >= height) {
           s.y = height - s.size / 2;
           s.vy = 0;
           s.placed = true;
         }
 
-        // Check collision with other shapes
         for (let other of shapes) {
           if (other === s || !other.placed) continue;
           const dx = Math.abs(s.x - other.x);
@@ -110,38 +114,31 @@
     });
   }
 
-  // --- Animation loop ---
   function animate() {
     ctx.clearRect(0, 0, width, height);
 
-    // Stars background
-    ctx.fillStyle = "#fff";
+    ctx.fillStyle = "rgba(255, 255, 255, 0.7)";
     stars.forEach(star => {
       ctx.beginPath();
       ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
       ctx.fill();
 
-      // Subtle fluid drift
       star.y += star.speed;
       if (star.y > height) star.y = 0;
     });
 
-    // Draw stacked shapes
-    updateShapes();
-    shapes.forEach(s => drawShape(s));
-
-    // Cursor shape preview
-    if (cursorShape) drawShape(cursorShape, 0.3);
-
-    requestAnimationFrame(animate);
+    if (!prefersReducedMotion) {
+      updateShapes();
+      shapes.forEach(s => drawShape(s, 0.14));
+      if (cursorShape) drawShape(cursorShape, 0.08);
+      requestAnimationFrame(animate);
+    }
   }
 
   animate();
 
-  // Resize handling
   window.addEventListener("resize", () => {
     width = canvas.width = window.innerWidth;
     height = canvas.height = window.innerHeight;
   });
 })();
-
