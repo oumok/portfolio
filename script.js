@@ -122,34 +122,34 @@ function renderCard(project, gridEl) {
   article.setAttribute('aria-label', `Open project: ${project.title}`);
 
   const mediaHtml = thumb
-    ? `<img class="card__thumb" loading="lazy" src="${escapeHtml(thumb)}" alt="${escapeHtml(project.title)}">`
-    : `<div class="card__placeholder">
+    ? `<div class="card__media">
+         <img class="card__thumb" loading="lazy" src="${escapeHtml(thumb)}" alt="${escapeHtml(project.title)}">
+       </div>`
+    : `<div class="card__media card__media--placeholder">
          ${project.phase && project.phase.toLowerCase() !== statusText.toLowerCase() ? `<span class="card__placeholder-phase">${escapeHtml(project.phase)}</span>` : ''}
          <span class="card__placeholder-title">${escapeHtml(project.title)}</span>
        </div>`;
 
-  const statusBadge = statusText
+  const statusPill = statusText
     ? `<span class="badge ${statusBadgeClass(statusText)}">${escapeHtml(statusText)}</span>`
-    : '<span></span>';
+    : '';
 
-  const countBadge = imgCount > 0
-    ? `<span class="badge badge--count">${imgCount} ${imgCount === 1 ? 'photo' : 'photos'}</span>`
-    : `<span class="badge badge--subtle">Coming soon</span>`;
+  const countText = imgCount > 0
+    ? `${imgCount} ${imgCount === 1 ? 'photo' : 'photos'}`
+    : 'Coming soon';
 
-  const labelHtml = thumb
-    ? `<div class="card__label">
-         <div class="card__label-row">
-           <span class="card__title">${escapeHtml(project.title)}</span>
-           <span class="card__cta">Gallery →</span>
-         </div>
-         ${project.description ? `<span class="card__sub">${escapeHtml(project.description)}</span>` : ''}
-       </div>`
-    : `<div class="card__label card__label--no-image">
-         ${project.description ? `<span class="card__sub card__sub--two-line">${escapeHtml(project.description)}</span>` : ''}
-         <span class="card__cta">View details →</span>
-       </div>`;
+  const footerHtml = `<div class="card__body">
+    <div class="card__meta-row">
+      <span class="card__title">${escapeHtml(project.title)}</span>
+      <span class="card__count">${escapeHtml(countText)}</span>
+    </div>
+    <div class="card__footer-row">
+      ${statusPill}
+      ${project.description ? `<span class="card__sub">${escapeHtml(project.description)}</span>` : '<span></span>'}
+    </div>
+  </div>`;
 
-  article.innerHTML = `<div class="card__badges">${statusBadge}${countBadge}</div>${mediaHtml}${labelHtml}`;
+  article.innerHTML = `${mediaHtml}${footerHtml}`;
 
   const open = (e) => {
     e.stopPropagation();
